@@ -6,7 +6,6 @@
 Ciência da Computação · UNIVALI · Prof. Felipe Viel
 **Autor:** Kauê Patrick de Brito · dezembro de 2026
 
-**Entregáveis:** [Notebook (Colab)](Trabalho_Final_CIFAR10_final.ipynb) · [Relatório (PDF)](Relatorio.pdf) · [Slides (PDF)](Slides.pdf)
 
 Uma CNN treinada do zero no CIFAR-10, em quatro versões que só mudam a imagem de entrada: a original 32×32 e três versões ampliadas para 64×64 com a OpenCV. Os quatro modelos passaram da meta de 80% no teste (**85,36% a 85,90%**), mas o upscaling não trouxe ganho real: no máximo **+0,13 ponto percentual**, com um treino cerca de **2,6× mais lento**.
 
